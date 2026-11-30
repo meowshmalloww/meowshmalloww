@@ -1,6 +1,7 @@
 <div align="center">
   <h1>🐈 meowshmalloww</h1>
   <p><a href="https://www.linkedin.com/in/zhiyu-wen-b4a8b33a0/">LinkedIn</a> · 📍 San Francisco, USA · he/him</p>
+  <p><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,java,py,cs,flutter,dart,kotlin,pytorch,tensorflow&perline=9&theme=light" alt="TypeScript, Java, Python, C#, Flutter, Dart, Kotlin, PyTorch, and TensorFlow" /></a></p>
   <p>🐾　🐾　🐾</p>
 </div>
 
